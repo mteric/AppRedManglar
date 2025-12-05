@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "244242829575",
+    "project_id": "red-manglar",
+    "storage_bucket": "red-manglar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:244242829575:android:21da973402862581b3f5a2",
+        "android_client_info": {
+          "package_name": "dev.cedes.redmanglar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "244242829575-2m9pbmkq4ar6rldle8p9uopch94k5gs7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "dev.cedes.redmanglar",
+            "certificate_hash": "5fd4dbad9d925f863fcc4250bdecc76d875f9343"
+          }
+        },
+        {
+          "client_id": "244242829575-v4mo9fi5rrsoei3tc6eh8c1a6vgl9cuc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDHUu6I-PTFHbSsyc06FA4-pCELXVrXOc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "244242829575-v4mo9fi5rrsoei3tc6eh8c1a6vgl9cuc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

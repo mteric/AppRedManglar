@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Sombra/Resplandor (Para el efecto de brillo temático) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="12dp" />
+            <solid android:color="#2c2c2c" />
+            <stroke android:width="2dp" android:color="#FF4500" />
+        </shape>
+    </item>
+    <!-- Contenido Interior -->
+    <item android:bottom="4dp" android:left="2dp" android:right="2dp" android:top="2dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="10dp" />
+            <solid android:color="#1F1F1F" />
+        </shape>
+    </item>
+</layer-list>
